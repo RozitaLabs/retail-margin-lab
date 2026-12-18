@@ -31,4 +31,4 @@ The generator uses a fixed random seed. No downloads, credentials or client reco
 
 ## Project provenance
 
-This is an AI-assisted demonstration using generated data. It represents a fictional business scenario and contains no previous client work.
+This is a demonstration using generated data. It represents a fictional business scenario and contains no previous client work.
